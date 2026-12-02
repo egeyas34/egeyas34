@@ -1,81 +1,52 @@
 # Hi, I'm Ege 👋
 
-**Co-founder & CEO of [Heala](https://heala.fit)** · Computer Science student at the **University of Manchester** (Year 2, graduating 2028)
+### Co-founder & CEO @ [Heala](https://heala.fit)
 
-I love taking an idea the whole way: shaping it, designing the experience, building it, and getting it in front of real users. Right now that's Heala, an AI fitness coach for iPhone and Apple Watch that we launched on the App Store in October 2026.
+I'm a Computer Science student at the University of Manchester (Year 2, graduating 2028). I love taking an idea the whole way: shaping it, designing it, building it and getting it in front of real users.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ege_Yasayanlar-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==)](https://www.linkedin.com/in/ege-yasayanlar/)
-[![Heala](https://img.shields.io/badge/Website-heala.fit-555555?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=111111)](https://heala.fit)
-[![App Store](https://img.shields.io/badge/App_Store-Download_Heala-0D96F6?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/us/app/heala-ai-fitness-coach/id6814499922)
+## 🚀 What I'm working on
 
----
+**[Heala: AI Fitness Coach](https://apps.apple.com/us/app/heala-ai-fitness-coach/id6814499922)**
+Your whole health in one app for iPhone and Apple Watch: food, training, sleep and recovery, with an AI coach that does things for you, not just talks.
 
-## 🏃 Heala: AI fitness coach for iPhone and Apple Watch
+* Launched on the App Store in October 2026, under six months after the first commit: **1,200+ downloads**, **4,500+ meals logged** and a **4.7★ rating**
+* I lead product, UX and UI, and built the React Native and TypeScript app together with my co-founder
+* An AI coach with **68 tools** that can do anything you can do by hand: start or edit a workout, set a goal, log a saved food, change a setting, and bring back something you deleted, by name
+* Heala Console, the Next.js and Supabase analytics app we run the company from: sign-up funnel, retention, revenue, ads and live social stats
+* Our own data showed that people who log food on 3 days in their first week are about **6× more likely** to still be active a month later, so that's what we build around
 
-[heala.fit](https://heala.fit) · [App Store](https://apps.apple.com/us/app/heala-ai-fitness-coach/id6814499922) · *code is private*
+The code is private, but I'm happy to walk you through it.
 
-Most people juggle one app for food, another for workouts, another for sleep and another for recovery. Heala puts nutrition, training, sleep, recovery and wearable data in one place, and an AI coach turns it into a clear answer to "what should I do today?"
+## 🧪 Projects
 
-- **Shipped in under six months.** Launched in October 2026 and reached **800+ downloads and 500+ sign-ups in the first two weeks**, with our first paying subscribers.
-- **Product, UX and UI.** I came up with most of the features: the main dashboard, Fuel (nutrition and AI meal scanning), workouts, the AI coach, habits, cycle tracking and the cardio map. I built the interface with my co-founder in React Native and TypeScript, including the Cardio hub, a share-card studio and the Career page.
-- **Heala Console.** An internal admin app in Next.js that we run the company from: sign-ups, retention, active users by plan, revenue and ad spend, a budget calendar and an issues queue.
-- **Heala Creators.** A self-serve creator programme at heala.fit/creators, with sign-up, per-video rewards and a review queue.
-- **Growth, in-house.** We run all marketing as a team of two: Meta Ads, Apple Ads and organic social. I make our video ads myself with AI tools.
+**[Wellby](https://github.com/egeyas34/mubit-hack-26)**: Mubit "Night Shift" hackathon, London (Oct 2026)
+A patient portal our team built in one weekend: symptom intake routed to one of seven care pathways, appointment booking, a chat assistant, and a UK urgent-care finder with wait-time forecasts.
+`React` `TypeScript` `Express` `SQLite`
 
-`React Native` `TypeScript` `Expo` `Apple Watch` `Next.js` `Supabase` `Meta Ads` `Apple Ads`
+**Hub**
+My own planning and study app: daily progress rings, week-by-week guides for my ten Year 2 modules, and interactive lessons in Python, TypeScript, SQL and machine learning.
+`React` `Vite`
 
-## 🗓 Hub: one app for my whole year
+**Projeman**: University of Manchester team project
+A gamified project-management web app built by a team of six. I led the frontend and UI.
+`Django` `MySQL` `JavaScript`
 
-A personal planning and study app I designed and built for myself.
-
-- **Today:** three progress rings, one per area of my life, that fill with what I actually finished today. Daily routines, deadlines sorted by days left, and week, month and year calendar views.
-- **Learn:** my own interactive courses in Python, JavaScript and TypeScript, SQL and machine learning, built from custom teaching components.
-- **University:** all ten Year 2 modules, week by week, with a "flag to study" queue, notes for each week and a link to every page.
-- **Light and dark themes**, with every text element checked against WCAG AA contrast in both modes across 44 page states.
-
-`React` `Vite` `JavaScript` `CSS`
-
-## 🎓 Projeman: University of Manchester team project
-
-A project management web app with gamification, built by a team of six in first year.
-
-- Led the frontend and UI: the dashboard, task views and a dark-theme design system on Django templates.
-- Added modals, tab filters and form submissions without page reloads (fetch API), and worked with the backend team to connect the UI to Django views and MySQL.
-- Presented the UI and design decisions at the final demo.
-
-`Django` `MySQL` `JavaScript` `HTML` `CSS`
-
----
-
-## 🛠 Tech I use
+## 🛠 Tech
 
 **Languages**
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
+TypeScript · JavaScript · Python · Java · SQL · HTML · CSS
 
-**Frameworks**
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+**Frameworks & data**
+React Native (Expo) · React · Next.js · Node.js · Django · Supabase · PostgreSQL
 
-**Data, infrastructure and AI**
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=flat-square&logo=elevenlabs&logoColor=white)
+**Product & growth**
+Product strategy · UX design · funnel and cohort analysis · pricing · App Store optimisation · Meta Ads · Apple Ads
 
-**Product:** product strategy · UX design · user flows · prototyping · App Store page design · Meta Ads · Apple Ads
+## 🎓 Education
 
----
+**University of Manchester**
+BSc Computer Science, graduating 2028
 
-📍 Manchester, UK · 🗣 English and Turkish · 🏃 Running and university societies
+### Let's connect
 
-Most of my code lives in private repositories. Message me on [LinkedIn](https://www.linkedin.com/in/ege-yasayanlar/) and I'm happy to walk you through any of it.
+🌐 [heala.fit](https://heala.fit) · [App Store](https://apps.apple.com/us/app/heala-ai-fitness-coach/id6814499922) · [LinkedIn](https://www.linkedin.com/in/ege-yasayanlar/)
