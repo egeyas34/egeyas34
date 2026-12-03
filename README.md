@@ -8,7 +8,7 @@
 
 **I'm Ege, co-founder and CEO of Heala** and a second-year Computer Science student at the University of Manchester.
 
-I like problems more than ideas. I'll turn one over until I see a way to crack it, then build the thing and put it in people's hands.
+Understand the problem and the solution follows. The real test is whether other people want it gone as badly as you do. When they do, I build.
 
 ### <img src="https://raw.githubusercontent.com/egeyas34/egeyas34/main/assets/heala-icon.png" width="26" align="top" alt=""> Heala: AI Fitness Coach
 
