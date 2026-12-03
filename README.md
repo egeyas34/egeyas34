@@ -1,34 +1,29 @@
-<h2 align="center">Ege Yasayanlar</h2>
+<a href="https://apps.apple.com/us/app/heala-ai-fitness-coach/id6814499922"><img src="https://raw.githubusercontent.com/egeyas34/egeyas34/main/assets/banner.png" width="100%" alt="Heala: AI Fitness Coach. All your health. One coach that acts. Training, cardio, food, sleep, recovery and cycle in one app. Download on the App Store, Google Play soon. Works with WHOOP, Apple Watch and Fitbit."></a>
 
 <p align="center">
-  <b>I turn ideas into products people actually use.</b><br>
-  Co-founder &amp; CEO of <a href="https://heala.fit">Heala</a> · Computer Science at the University of Manchester
-</p>
-
-<p align="center">
-  <a href="https://apps.apple.com/us/app/heala-ai-fitness-coach/id6814499922">App Store</a> ·
-  <a href="https://heala.fit">heala.fit</a> ·
+  <a href="https://apps.apple.com/us/app/heala-ai-fitness-coach/id6814499922"><b>Get Heala on the App Store</b></a> &nbsp;·&nbsp;
+  <a href="https://heala.fit">heala.fit</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/ege-yasayanlar/">LinkedIn</a>
 </p>
 
----
+**I'm Ege, co-founder and CEO of Heala.** I'm also a second-year Computer Science student at the University of Manchester. People keep telling me to pick one. So far I haven't.
 
-### Heala: AI Fitness Coach
+What I like most is taking an idea the whole way: shaping it, designing it, building it, and getting it in front of real people.
+
+### <img src="https://raw.githubusercontent.com/egeyas34/egeyas34/main/assets/heala-icon.png" width="26" align="top" alt=""> Heala: AI Fitness Coach
 
 I co-founded Heala with [Kerem Erol](https://github.com/Kerol-Dev). It puts food, training, sleep and recovery into one app for iPhone and Apple Watch, with an AI coach that actually does things for you. We launched on the App Store in October 2026, under six months after our first commit.
 
-| 1,200+ | 4,500+ | 4.7★ | 68 |
-|:---:|:---:|:---:|:---:|
-| downloads | meals logged | App Store rating | tools in our AI coach |
+<img src="https://raw.githubusercontent.com/egeyas34/egeyas34/main/assets/stats.png" width="100%" alt="1,200+ App Store downloads, 4,500+ meals logged, 4.7 star App Store rating, 68 tools in the AI coach">
 
 **My part**
 
-- **Product and design.** I came up with most of what's in the app, from AI food-photo logging to workouts, habits and cycle tracking, and I lead UX and UI. Kerem leads backend and systems, and we built the React Native app together.
-- **The coach.** I gave it the tools to do anything you can do by hand: start or edit a workout, set a goal, log a saved food, change a setting, or bring back something you deleted, just by naming it.
-- **Heala Console.** The Next.js and Supabase app we run the company from: sign-ups, retention, revenue, ads and social stats in one place.
-- **Reading the data.** People who log food on 3 days in their first week are about 6× more likely to still be active a month later, so that's what we build around.
+- **Product and design.** I came up with most of what's in the app, and I lead UX and UI. Kerem leads backend and systems, and we built the React Native app together.
+- **The AI coach.** I gave it the tools to do what you'd do by hand: start a workout, set a goal, log your usual breakfast, or bring back something you deleted.
+- **Heala Console.** The Next.js and Supabase app we run the company from: sign-ups, retention, revenue, ads and social in one place.
+- **The data.** People who log food on 3 days in their first week are about 6× more likely to still be around a month later, so that's what we build for.
 
-> The Heala code is private. I'm happy to walk you through it on a call.
+> The Heala code is private. Message me and I'll happily walk you through it.
 
 ### Other things I've built
 
@@ -40,7 +35,7 @@ I co-founded Heala with [Kerem Erol](https://github.com/Kerol-Dev). It puts food
 
 ### Tools I reach for
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,java,react,nextjs,nodejs,django,supabase,postgres,git&perline=11" alt="TypeScript, JavaScript, Python, Java, React, Next.js, Node.js, Django, Supabase, PostgreSQL, Git" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,java,react,nextjs,nodejs,django,supabase,postgres,git&perline=11" alt="TypeScript, JavaScript, Python, Java, React, Next.js, Node.js, Django, Supabase, PostgreSQL, Git">
 
 ### Right now
 
