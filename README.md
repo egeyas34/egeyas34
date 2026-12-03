@@ -6,9 +6,9 @@
   <a href="https://www.linkedin.com/in/ege-yasayanlar/">LinkedIn</a>
 </p>
 
-**I'm Ege, co-founder and CEO of Heala.** I'm also a second-year Computer Science student at the University of Manchester. People keep telling me to pick one. So far I haven't.
+**I'm Ege, co-founder and CEO of Heala** and a second-year Computer Science student at the University of Manchester.
 
-What I like most is taking an idea the whole way: shaping it, designing it, building it, and getting it in front of real people.
+I like problems more than ideas. I'll turn one over until I see a way to crack it, then build the thing and put it in people's hands.
 
 ### <img src="https://raw.githubusercontent.com/egeyas34/egeyas34/main/assets/heala-icon.png" width="26" align="top" alt=""> Heala: AI Fitness Coach
 
